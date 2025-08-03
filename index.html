@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hair Appointment Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="form-container">
+    <h1>Book Your Hair Appointment</h1>
+    <form action="#">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="service">Type of Service:</label>
+      <select id="service" name="service" required>
+        <option value="">--Please choose--</option>
+        <option value="braids">Braids</option>
+        <option value="cornrows">Cornrows</option>
+        <option value="twists">Twists</option>
+        <option value="relaxer">Relaxer</option>
+        <option value="wig">Wig Installation</option>
+      </select>
+
+      <label for="date">Preferred Date:</label>
+      <input type="date" id="date" name="date" required>
+
+      <label for="time">Preferred Time:</label>
+      <input type="time" id="time" name="time" required>
+
+      <button type="submit">Book Appointment</button>
+    </form>
+  </div>
+</body>
+</html>
